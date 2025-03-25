@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*-checkpoint.ipynb
+
+# Model weights & checkpoints — download, don't commit
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.dat
+*.h5
+*.pkl
+JoJoGAN/models/*
+!JoJoGAN/models/README.txt
+JoJoGAN/pretrained_models/*
+!JoJoGAN/pretrained_models/model_ir_se50.pth.txt
+JoJoGAN/inversion_codes/
+!**/README.txt
+
+# Data & pipeline outputs — copyrighted, never commit
+dataset/*/
+rawdata/
+results/*/
+real_faces/*
+!real_faces/README.txt
+!results/README.txt
+!dataset/dataset.txt
+
+# Downloaded archives
+*.zip
+*.zip.*
+*.tar.gz
+*.whl
+
+# Experiment tracking
+wandb/
+runs/
+lightning_logs/
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Secrets
+.env
+.env.*
+*.key
+secrets.json

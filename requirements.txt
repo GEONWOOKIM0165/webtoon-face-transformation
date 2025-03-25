@@ -1,0 +1,16 @@
+# Install PyTorch first to match your CUDA/CPU setup: https://pytorch.org/get-started/locally/
+torch
+torchvision
+
+numpy
+opencv-python
+Pillow
+requests
+tqdm
+matplotlib
+scikit-learn
+scipy
+dlib
+
+# Optional: only if you package JoJoGAN with Replicate Cog (JoJoGAN/predict.py)
+# cog
